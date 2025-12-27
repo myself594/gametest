@@ -1,0 +1,32 @@
+# Godot 4+ specific ignores
+.godot/
+
+# Godot-specific ignores
+*.translation
+
+# Imported textures and samples
+.import/
+
+# Exported builds
+exports/
+*.exe
+*.apk
+*.aab
+*.pck
+
+# Mono-specific ignores
+.mono/
+data_*/
+mono_crash.*.json
+
+# System/IDE ignores
+.DS_Store
+*.swp
+*.swo
+*~
+.vscode/
+*.code-workspace
+
+# Python cache
+__pycache__/
+*.pyc
